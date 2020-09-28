@@ -16,3 +16,8 @@ Finally, add the new blocks to the menu [(see example lines 869-876)](https://gi
     </category>
 ```
 
+
+# Block Factory
+
+You could use the [Blockly Developer Tools](https://blockly-demo.appspot.com/static/demos/blockfactory/index.html) to visually create new  blocks' definition, and then manually add the code part.
+
